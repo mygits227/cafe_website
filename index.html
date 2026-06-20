@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Cafe</title>
+       <meta name="viewport" content="width=device-width, initial-scale:1.0">
+       <style>
+         *
+        {
+         margin:0;
+         padding:0;
+         box-sizing: border-box;
+        }
+          body{
+               background-color: rgb(254, 207, 215);
+          }
+          .container
+          {
+            width:100%;
+            border : 2px solid rgb(19, 18, 18);
+          }
+          .header
+          {
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding:15px;
+            background-color: rgb(17, 17, 54);
+            border-bottom: 3px solid black;
+          }
+          
+          .logo
+          {
+            width:15%;
+            max-width:80px;
+            border-radius:7px ;
+            height:60px;
+            background-image:url("logo.png");
+            background-position:center;
+            background-repeat:no-repeat;
+            text-align: center;  
+            line-height: 60px;   
+
+          }.menu
+          {
+           width:600px;
+           height:45px;
+           border-radius:8px;
+           text-align: center;
+           line-height: 40px;
+          }
+          .menu li
+          {
+            display: inline-block;
+            margin-left: 25px;
+          }
+          .menu a
+          {
+              text-decoration: none;
+              color: #c9c9d5;
+              font-weight: bold;
+              font-size: 20px;
+          }
+          .menu a:hover
+          {
+             color:#925808;
+          }
+         .banner
+         {
+            height:350px;
+            border-bottom: 2px solid black;
+            justify-content: center;
+            line-height:140px;
+            font-size:30px;
+            font-weight: bold;
+            color:white;
+            background-image:url("home-banner(1).jpg");
+            background-position:center;
+            background-repeat:no-repeat;
+         }
+         .banner h1{
+          margin-bottom:5px;
+          align-items: center;
+          line-height:2.3;
+          }
+
+          .banner p{
+          align-items: center;
+          line-height:0.3;
+          font-size:25px;
+           }
+         .content
+         {
+            display:flex;
+            padding:20px;
+            gap:20px;
+            border-bottom: 3px solid black;
+            background-color: rgb(2, 32, 59);
+         }
+         .left
+         {
+            width:30%;
+         } 
+         .small-box
+         {
+            height:120px;
+            border: 2px solid black;
+            background-color :rgb(239, 229, 214);
+            border-radius:9px;
+            margin-bottom: 20px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+         }
+         .i1
+         {
+            background-image:url("about-pic.jpg");
+            background-position: center;
+            background-size:cover;
+         }
+         .i2
+         {
+            background-image:url("about-pic2.jpg");
+            background-position: center;
+            background-size:cover;
+         }
+         .right
+         {
+            width:70%;
+            border:2px solid black;
+            min-height:260px;
+            display:flex;
+            justify-content:center;
+            font-size:20px;
+            color:white;
+            text-align:justify;
+            border-radius:9px;
+            font-weight:bold;
+            align-items:center;
+            background-image:url("home- pic-main.jpg");
+            background-position:center center;
+            background-repeat:no-repeat;
+            background-size: cover;
+         }
+         .footer-boxes
+         {
+            display:flex;
+            justify-content:space-around;
+            padding:20px;
+            border: 2px solid black;
+            background-color: #F5EFE6;
+         }
+         .footer-box
+         {
+            width:22%;
+            height:120px;
+            border: 2px solid black;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            color:#ff9900;
+            font-size: medium;
+            border-radius:7px;
+            
+         }
+         .i3
+         {
+            background-image:url("gallery-1.jpg");
+            background-position: center;
+            background-size:cover;
+         }
+         .i4
+         {
+            background-image:url("gallery-2.jpg");
+            background-position:center center;
+            background-size:cover;
+         }
+         .i5
+         {
+            background-image:url("gallery-3.jpg");
+            background-position: center;
+            background-size:cover;
+         }
+         .i6
+         {
+            background-image:url("gallery-4.jpg");
+            background-position: center;
+            background-size:cover;
+         }
+         .copyright
+         {
+            text-align:center;
+            color: #F5EFE6;
+            background-color:#111136 ;
+            padding:15px;
+         } 
+         @media(max-width:768px)
+         {
+            .content{
+                flex-direction:column;
+            }
+            .left,.right{
+              width:100%;
+            }
+            .footer-boxes
+            {
+                flex-wrap:wrap;
+                gap:15px;
+            }
+            .footer-boxes{
+                width:48%;
+            }
+         }
+         @media (max-width:480px)
+         {
+            .header
+            {
+              flex-direction:column;
+              gap:15px;
+            }
+            .menu{
+                width:100%;
+            }
+            .footer-box{
+                width:100%;
+            }
+            .banner{
+                height:120px;
+                font-size:18px;
+            }
+         }
+      </style>
+    </head>
+    <body>
+        <div class="container">
+
+            <div class="header">
+                <div class="logo"></div>
+                <div class="menu">
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="service.html">SERVICES</a></li>
+                        <li><a href="gallery.html">GALLERY</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="banner">
+                 <h1 align="center">Fresh Coffee Everyday</h1>
+                <p align="center">Experience the aroma of freshly brewed coffee.</p>
+
+            </div>
+            <div class="content">
+                <div class="left">
+                    <div class="small-box i1"></div>
+                    <div class="small-box i2">BOX2</div>
+
+                </div>
+                <div class="right">
+                    <p align="center">
+                Caffeein Queen is a cozy place where coffee lovers
+                gather to enjoy premium coffee, delicious snacks,
+                and a warm atmosphere.
+            </p>
+
+                </div>
+
+            </div>
+            <div class="footer-boxes">
+                <div class="footer-box i3" align="top"> </div>
+                <div class="footer-box i4" align="top"></div>
+                <div class="footer-box i5" align="top"></div>
+                <div class="footer-box i6" align="top"></div>
+            </div>
+            <div class="copyright">
+               <h3>2026 Caffeein Queen</h2>
+            </div>
+        </div>
+    </body>
+</html>
