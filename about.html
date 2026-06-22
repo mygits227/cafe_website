@@ -65,69 +65,161 @@
           {
              color:#925808;
           }
-         .banner
-         {
-            height:350px;
-            border-bottom: 2px solid black;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size:30px;
-            font-weight: bolder;
-            color: rgb(10, 41, 68);
-            background-image:url("about-banner.jpg") ;
-            background-position:center;
-            background-size:cover;
-         }
+        .banner
+{
+    height:350px;
+    background-image:url("about-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    border-bottom:2px solid black;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner h1
+{
+    font-size:70px;
+    color:white;
+    text-shadow:2px 2px 8px black;
+    margin-bottom:10px; 
+}
+
+.banner p
+{
+    font-size:26px;
+    color:rgb(230, 159, 45);
+    font-weight:bold;
+    text-shadow:2px 2px 5px black;
+}
          .content
          {
-            align-items: center;
-            padding:20px;
-            gap:20px;
-            border-bottom: 3px solid black;
-            background-color: rgb(2, 32, 59);
+            padding:15px;
+            background-color: rgb(218, 210, 210);
          }
-       
-         .right
-         {
-            width: 100%;
-            border:2px solid black;
-            min-height:300px;
-            display:flex;
-            justify-content:center;
-            font-size:24px;
-            border-radius:9px;
-            font-weight:bold;
-            margin-bottom:10px;
-            align-items:center;
-            background-image:url("contact-main.jpg");
-            background-position:center;
-            background-size:cover;
-         }
+.right
+{
+    width:100%;
+    height:300px;
+    border:2px solid black;
+    border-radius:9px;
+    background-image:url("footer of home.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    padding:25px;
+    color:white;
+
+    background-color:rgba(0,0,0,0.4);
+    background-blend-mode:darken;
+}
+
+.right h2
+{
+    font-size:42px;
+    color:#FFD700;
+    margin-bottom:10px;
+    text-align:center;
+    text-shadow:2px 2px 5px black;
+}
+
+.right p
+{
+    font-size:22px;
+    line-height:1.6;
+    text-align:left;
+    color:#F5F5F5;
+    text-align: justify;
+    max-width:700px;
+}
            .left
          {
             display: flex;
             width:100%;
             align-items: center;
-            padding:20px;
+            padding:15px;
             gap:20px;
             border-bottom: 3px solid black;
-            background-color: rgb(2, 32, 59);
+            background-color: rgb(1, 21, 38);
 
          } 
-         .small-box
+         .about-text
          {
-            width:46%;
-            height:120px;
-            align-items:center;
-            border: 2px solid black;
-            background-color :rgb(239, 229, 214);
-            border-radius:9px;
-            margin-bottom: 20px;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-         }
+    width:46%;
+    min-height:250px;
+    background-color:#d3d3d5;
+    border:2px solid black;
+    border-radius:9px;
+    padding:20px;
+}
+
+.about-text h2
+{
+    color:#873a02;
+    margin-bottom:15px;
+    font-size:30px;
+}
+
+.about-text p
+{
+    color:#1d1d1d;
+    font-size:18px;
+    line-height:1.8;
+}
+        .small-box
+{
+    width:46%;
+    height:340px;
+    border:2px solid black;
+    border-radius:9px;
+    margin-bottom:10px;
+    position:relative;
+    overflow:hidden;
+}
+
+.i1
+{
+    background-image:url("contact-main.jpg");
+    background-position:center;
+    background-size:cover;
+}
+
+.i2
+{
+    background-image:url("about-main content.jpg");
+    background-position:center;
+    background-size:cover;
+}
+
+.img-content
+{
+    position:absolute;
+    top:15px;
+    left:15px;
+    right:15px;
+    background:rgba(0,0,0,0.45);
+    padding:12px;
+    border-radius:8px;
+}
+
+.img-content h3
+{
+    color:#FFD700;
+    font-size:24px;
+    margin-bottom:8px;
+    text-align:center;
+}
+
+.img-content p
+{
+    color:white;
+    font-size:16px;
+    line-height:1.5;
+    text-align:center;
+}
          .footer-boxes
          {
             display:flex;
@@ -138,8 +230,8 @@
          }
          .footer-box
          {
-            width:22%;
-            height:120px;
+            width:45%;
+            height:300px;
             border: 2px solid black;
             display:flex;
             justify-content: center;
@@ -149,6 +241,20 @@
             border-radius:7px;
             background-color: rgb(55, 117, 232);
          }
+          .i3
+         {
+            background-image:url("about-foot1.jpg");
+            background-position:center;
+            background-size:cover ;
+         }
+         .i4
+         {
+             background-image:url("about-foot2.jpg");
+            background-position:center;
+            background-size:cover ;
+          
+         } 
+        
          .copyright
          {
             text-align:center;
@@ -169,10 +275,77 @@
                 flex-wrap:wrap;
                 gap:15px;
             }
-            .footer-boxes{
-                width:48%;
+            .footer-box{
+                width:100%;
             }
-         }
+        
+    .banner
+    {
+        height:250px;
+    }
+
+    .banner h1
+    {
+        font-size:45px;
+    }
+
+    .banner p
+    {
+        font-size:20px;
+    }
+
+    .right
+    {
+     padding:10px;
+    }
+    .right h2
+    {
+        font-size:30px;
+    }
+
+    .right p
+    {
+        font-size:18px;
+        line-height:1.2;
+    }
+
+    .left
+    {
+        flex-direction:column;
+    }
+
+    .small-box,
+    .about-text
+    {
+        width:100%;
+    }
+
+    .about-text h2
+    {
+        font-size:28px;
+    }
+
+    .about-text p
+    {
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .menu a
+    {
+        font-size:16px;
+    }
+    .img-content h3
+{
+    font-size:20px;
+}
+
+.img-content p
+{
+    font-size:14px;
+}
+}
+    
          @media (max-width:480px)
          {
             .header
@@ -190,6 +363,46 @@
                 height:120px;
                 font-size:18px;
             }
+            .banner h1
+{
+    font-size:32px;
+}
+
+.banner p
+{
+    font-size:14px;
+}
+
+.right h2
+{
+    font-size:24px;
+}
+
+.right p
+{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.about-text h2
+{
+    font-size:22px;
+}
+
+.about-text p
+{
+    font-size:14px;
+}
+
+.img-content h3
+{
+    font-size:16px;
+}
+
+.img-content p
+{
+    font-size:12px;
+}
          }
       </style>
     </head>
@@ -197,7 +410,7 @@
         <div class="container">
 
             <div class="header">
-                <div class="logo">LOGO</div>
+                <div class="logo"></div>
                 <div class="menu">
                     <ul>
                         <li><a href="index.html">HOME</a></li>
@@ -210,25 +423,72 @@
             </div>
 
             <div class="banner">
-                Banner Section
+                 <h1 align="center">About Us</h1>
+                <p align="center">Learn more about Caffeein Queen Cafe</p>
+
             </div>
-            <div class="content">
-               
-                <div class="right">
-                    Main Content Area
+            <div class="content">   
+                 <div class="right">
+                   <h2>Our Story</h2>
+                    <p>
+                    Caffeine Queen Cafe was founded with a simple vision:
+                    to create a warm and welcoming space where friends,
+                    families, and coffee lovers can relax and enjoy
+                    exceptional coffee and delicious treats.
+
+                   Since our beginning, we have focused on quality,
+                   comfort, and customer happiness. Every cup of coffee
+                   is prepared with care, using premium ingredients and
+                   served in a cozy atmosphere designed to make every
+                   visit memorable.    
+    </p>
+</div>
                 </div>
             </div>    
             <div class="left">
-                    <div class="small-box i1">BOX1</div>
-                    <div class="small-box i2">BOX2</div>
+                    <div class="small-box i1">
+    <div class="img-content">
+        <h3>Crafted With Passion</h3>
+        <p>
+            Every cup tells a story of quality,
+            dedication and unforgettable flavor.
+        </p>
+    </div>
+</div>
 
+<div class="small-box i2">
+    <div class="img-content">
+        <h3>Moments Worth Sharing</h3>
+        <p>
+            Creating a warm space where coffee,
+            comfort and conversations come together.
+        </p>
+    </div>
+</div>
+                    
+                   <div class="about-text">
+                      <h2>Why Choose Us?</h2>
+
+                      <p>
+                         ✓ Freshly brewed premium coffee<br><br>
+
+                         ✓ Comfortable and stylish seating<br><br>
+
+                         ✓ Friendly and professional staff<br><br>
+
+                         ✓ Fresh bakery items and desserts<br><br>
+
+                          ✓ Perfect place for meetings and relaxation
+                     </p>
+                  </div>
             </div>
 
+            
+
             <div class="footer-boxes">
-                <div class="footer-box">1</div>
-                <div class="footer-box">2</div>
-                <div class="footer-box">3</div>
-                <div class="footer-box">4</div>
+                <div class="footer-box i3" align="top"></div>
+                <div class="footer-box i4" align="top"></div>
+               
             </div>
             <div class="copyright">
                2026 
